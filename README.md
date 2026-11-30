@@ -35,33 +35,33 @@ Awesome list for Hyprland, that includes useful tools and libraries that either 
 
 ## Plugins
 
-* [hyprspace](https://github.com/KZDKM/Hyprspace) ⭐ 1,326 | 🐛 79 | 🌐 C++ | 📅 2026-10-30 ![c++][cpp] (Hyprland plugin that adds workspace overview similar to KDE Plasma and macOS)
-* [hy3](https://github.com/outfoxxed/hy3) ⭐ 1,206 | 🐛 105 | 🌐 C++ | 📅 2026-10-30 ![c++][cpp] (Adds i3-like manual tiling)
+* [hyprspace](https://github.com/KZDKM/Hyprspace) ⭐ 1,327 | 🐛 79 | 🌐 C++ | 📅 2026-10-30 ![c++][cpp] (Hyprland plugin that adds workspace overview similar to KDE Plasma and macOS)
+* [hy3](https://github.com/outfoxxed/hy3) ⭐ 1,205 | 🐛 105 | 🌐 C++ | 📅 2026-10-30 ![c++][cpp] (Adds i3-like manual tiling)
 * [split-monitor-workspaces](https://github.com/Duckonaut/split-monitor-workspaces) ⭐ 813 | 🐛 6 | 🌐 Lua | 📅 2026-11-10 ![c++][cpp] (A small Hyprland plugin to provide awesome-like workspace behavior)
-* [dynamic-cursors](https://github.com/VirtCode/hypr-dynamic-cursors) ⭐ 769 | 🐛 24 | 🌐 C++ | 📅 2026-10-05 ![c++][cpp] (A plugin to make your hyprland cursor more realistic, also adds shake to find.)
-* [hyprgrass](https://github.com/horriblename/hyprgrass) ⭐ 607 | 🐛 15 | 🌐 C++ | 📅 2026-11-25 ![c++][cpp] (Hyprland plugin for touch screen gestures)
+* [dynamic-cursors](https://github.com/VirtCode/hypr-dynamic-cursors) ⭐ 770 | 🐛 24 | 🌐 C++ | 📅 2026-10-05 ![c++][cpp] (A plugin to make your hyprland cursor more realistic, also adds shake to find.)
+* [hyprgrass](https://github.com/horriblename/hyprgrass) ⭐ 607 | 🐛 16 | 🌐 C++ | 📅 2026-11-29 ![c++][cpp] (Hyprland plugin for touch screen gestures)
 * [hyprscroller](https://github.com/dawsers/hyprscroller) ⚠️ Archived ![c++][cpp] (Scrolling layout plugin similar to PaperWM or niri)
-* [Hyprtasking](https://github.com/raybbian/hyprtasking) ⭐ 399 | 🐛 37 | 🌐 C++ | 📅 2026-11-10 ![c++][cpp] (Powerful workspace management plugin, packed with features)
+* [Hyprtasking](https://github.com/raybbian/hyprtasking) ⭐ 399 | 🐛 38 | 🌐 C++ | 📅 2026-11-10 ![c++][cpp] (Powerful workspace management plugin, packed with features)
 * [hyprland-virtual-desktops](https://github.com/levnikmyskin/hyprland-virtual-desktops) ⭐ 327 | 🐛 13 | 🌐 C++ | 📅 2026-11-09 ![c++][cpp] (Manages multiple screen's workspaces as if they were a single virtual desktop)
-* [hyprland-easymotion](https://github.com/zakk4223/hyprland-easymotion) ⭐ 162 | 🐛 17 | 🌐 C++ | 📅 2026-06-07 ![c++][cpp] (Plugin to enable 'easymotion' navigation. Inspired by Xmonad easymotion)
+* [hyprland-easymotion](https://github.com/zakk4223/hyprland-easymotion) ⭐ 161 | 🐛 17 | 🌐 C++ | 📅 2026-06-07 ![c++][cpp] (Plugin to enable 'easymotion' navigation. Inspired by Xmonad easymotion)
 * [hyprfocus](https://github.com/pyt0xic/hyprfocus) ⭐ 153 | 🐛 12 | 🌐 C++ | 📅 2025-10-05 ![c++][cpp] (Flashfocus-inspired plugin that adds flashing when changing focus, useful for borderless)
-* [hyprchroma](https://github.com/alexhulbert/Hyprchroma) ⭐ 148 | 🐛 1 | 🌐 C++ | 📅 2025-08-09 ![c++][cpp] (Adds transparent background support to applications that don't normally support it without decreasing opacity or affecting readability)
+* [hyprchroma](https://github.com/alexhulbert/Hyprchroma) ⭐ 147 | 🐛 1 | 🌐 C++ | 📅 2025-08-09 ![c++][cpp] (Adds transparent background support to applications that don't normally support it without decreasing opacity or affecting readability)
 * [Hypr-DarkWindow](https://github.com/micha4w/Hypr-DarkWindow) ⭐ 138 | 🐛 1 | 🌐 C++ | 📅 2026-11-19 ![c++][cpp] (Hyprland plugin that adds possibility to invert the color of specific windows)
 * [hyprNStack](https://github.com/zakk4223/hyprNStack) ⭐ 117 | 🐛 17 | 🌐 C++ | 📅 2026-03-29 ![c++][cpp] (Hyprland plugin for N-stack tiling layout)
 * [hyprRiver](https://github.com/zakk4223/hyprRiver) ⭐ 73 | 🐛 4 | 🌐 C++ | 📅 2025-05-09 ![c++][cpp] (River layouts for Hyprland)
-* [Hyprmodoro](https://github.com/0xFMD/hyprmodoro) ⭐ 73 | 🐛 1 | 🌐 C++ | 📅 2026-03-12 ![c++][cpp] (A Pomodoro timer that shows progress in your window borders)
+* [Hyprmodoro](https://github.com/0xFMD/hyprmodoro) ⭐ 73 | 🐛 2 | 🌐 C++ | 📅 2026-03-12 ![c++][cpp] (A Pomodoro timer that shows progress in your window borders)
 * [hyprland-dwindle-autogroup](https://github.com/ItsDrike/hyprland-dwindle-autogroup) ⭐ 56 | 🐛 0 | 🌐 C++ | 📅 2026-11-05 ![c++][cpp] (Overrides grouping behavior on dwindle layout)
 * [hyprtoplr](https://github.com/SsubezZ/hyprtoplr) ⭐ 23 | 🐛 0 | 🌐 C++ | 📅 2026-01-01 ![c++][cpp] (Hyprland plugin for temporarily toggling top layer plugins above fullscreen windows)
 * [hycov](https://github.com/ernestoCruz05/hycov) ⭐ 11 | 🐛 0 | 🌐 C++ | 📅 2026-04-24 ![c++][cpp] (Hyprland plugin that displays all open clients in a grid view) (**FORK** original one is archived)
 * [hyprgamma](https://github.com/surprizeattackxx-dotcom/hypr-gamma) ⭐ 4 | 🐛 0 | 🌐 C++ | 📅 2026-10-23 ![c++][cpp] (Per-monitor brightness, contrast, and gamma control with GTK4 GUI)
 * [hyprslidr](https://gitlab.com/magus/hyprslidr) ![c++][cpp] (A Hyprland plugin for a sliding window layout. Inspired by PaperWM.)
 
-### [Official plugins](https://github.com/hyprwm/hyprland-plugins) ⭐ 1,483 | 🐛 163 | 🌐 C++ | 📅 2026-11-28
+### [Official plugins](https://github.com/hyprwm/hyprland-plugins) ⭐ 1,484 | 🐛 164 | 🌐 C++ | 📅 2026-11-28
 
-* [border++](https://github.com/hyprwm/hyprland-plugins/tree/main/borders-plus-plus) ⭐ 1,483 | 🐛 163 | 🌐 C++ | 📅 2026-11-28 ![c++][cpp] (Adds one or two additional borders to windows)
-* [cs:go vulkan fix](https://github.com/hyprwm/hyprland-plugins/tree/main/csgo-vulkan-fix) ⭐ 1,483 | 🐛 163 | 🌐 C++ | 📅 2026-11-28 ![c++][cpp] (Fixes custom resolutions on CS:GO with -vulkan)
-* [hyprbars](https://github.com/hyprwm/hyprland-plugins/tree/main/hyprbars) ⭐ 1,483 | 🐛 163 | 🌐 C++ | 📅 2026-11-28 ![c++][cpp] (Adds title bars to windows)
-* [hyprfocus](https://github.com/hyprwm/hyprland-plugins/tree/main/hyprfocus) ⭐ 1,483 | 🐛 163 | 🌐 C++ | 📅 2026-11-28 ![c++][cpp]\(Flashfocus for hyprland)
+* [border++](https://github.com/hyprwm/hyprland-plugins/tree/main/borders-plus-plus) ⭐ 1,484 | 🐛 164 | 🌐 C++ | 📅 2026-11-28 ![c++][cpp] (Adds one or two additional borders to windows)
+* [cs:go vulkan fix](https://github.com/hyprwm/hyprland-plugins/tree/main/csgo-vulkan-fix) ⭐ 1,484 | 🐛 164 | 🌐 C++ | 📅 2026-11-28 ![c++][cpp] (Fixes custom resolutions on CS:GO with -vulkan)
+* [hyprbars](https://github.com/hyprwm/hyprland-plugins/tree/main/hyprbars) ⭐ 1,484 | 🐛 164 | 🌐 C++ | 📅 2026-11-28 ![c++][cpp] (Adds title bars to windows)
+* [hyprfocus](https://github.com/hyprwm/hyprland-plugins/tree/main/hyprfocus) ⭐ 1,484 | 🐛 164 | 🌐 C++ | 📅 2026-11-28 ![c++][cpp]\(Flashfocus for hyprland)
 
 ### IPC plugins
 
@@ -84,31 +84,31 @@ These technically aren't hyprland plugins, but extend hyprland functionality usi
     * [monitors](https://hyprland-community.github.io/pyprland/monitors.html) (Simple and flexible monitor placement)
     * [shift\_monitors](https://hyprland-community.github.io/pyprland/shift_monitors.html) (Swaps monitors' workspaces)
     * [workspaces\_follow\_focus](https://hyprland-community.github.io/pyprland/workspaces_follow_focus.html) (Allows using any workspace on any monitor in a natural way)
-* [hyprland-canvas](https://github.com/zyrophix/hyprland-canvas) ⭐ 13 | 🐛 4 | 🌐 Python | 📅 2026-11-24 ![python][py] (Infinite canvas — pan floating windows like an infinite desktop)
+* [hyprland-canvas](https://github.com/zyrophix/hyprland-canvas) ⭐ 13 | 🐛 0 | 🌐 Python | 📅 2026-11-29 ![python][py] (Infinite canvas — pan floating windows like an infinite desktop)
 * [hdrop\_python](https://github.com/ZeroMapleQvQ/hdrop_python) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2025-01-13 ![python][py] (A python re-implementation of [contrib/hdrop](https://github.com/hyprwm/contrib/tree/main/hdrop) ⭐ 402 | 🐛 16 | 🌐 Shell | 📅 2026-11-25)
 
 ## Tools
 
 ### Official tools
 
-* [hyprlock](https://github.com/hyprwm/hyprlock) ⭐ 1,700 | 🐛 212 | 🌐 C++ | 📅 2026-11-24 ![C++][cpp] (Lock screen)
-* [hyprpaper](https://github.com/hyprwm/hyprpaper) ⭐ 1,365 | 🐛 55 | 🌐 C++ | 📅 2026-11-24 ![c++][cpp] (Wallpaper daemon)
-* [hyprpicker](https://github.com/hyprwm/hyprpicker) ⭐ 1,153 | 🐛 25 | 🌐 C++ | 📅 2026-11-16  ![c++][cpp] (Colorpicker)
+* [hyprlock](https://github.com/hyprwm/hyprlock) ⭐ 1,700 | 🐛 210 | 🌐 C++ | 📅 2026-11-29 ![C++][cpp] (Lock screen)
+* [hyprpaper](https://github.com/hyprwm/hyprpaper) ⭐ 1,365 | 🐛 52 | 🌐 C++ | 📅 2026-11-29 ![c++][cpp] (Wallpaper daemon)
+* [hyprpicker](https://github.com/hyprwm/hyprpicker) ⭐ 1,154 | 🐛 25 | 🌐 C++ | 📅 2026-11-16  ![c++][cpp] (Colorpicker)
 * [hypridle](https://github.com/hyprwm/hypridle) ⭐ 713 | 🐛 41 | 🌐 C++ | 📅 2026-11-28 ![C++][cpp] (Idle daemon)
 * [hyprcursor](https://github.com/hyprwm/hyprcursor) ⭐ 583 | 🐛 10 | 🌐 C++ | 📅 2026-11-16 ![C++][cpp] (Utility for creating cursors for Hyprland)
 * [hyprsunset](https://github.com/hyprwm/hyprsunset) ⭐ 492 | 🐛 17 | 🌐 C++ | 📅 2026-11-24 ![C++][cpp] (Hyprland utility for color temperature filter)
 
 ### Status Bar/Shell
 
-* [eww](https://github.com/elkowar/eww/) ⭐ 12,783 | 🐛 387 | 🌐 Rust | 📅 2026-07-17 ![rust][rs] (Widget framework built on gtk, that can be used as a statusbar)
-* [waybar](https://github.com/Alexays/Waybar/) ⭐ 12,207 | 🐛 763 | 🌐 C++ | 📅 2026-11-25 ![c++][cpp] (Highly customizable Wayland bar for Sway and Wlroots based compositors.)
+* [eww](https://github.com/elkowar/eww/) ⭐ 12,785 | 🐛 387 | 🌐 Rust | 📅 2026-07-17 ![rust][rs] (Widget framework built on gtk, that can be used as a statusbar)
+* [waybar](https://github.com/Alexays/Waybar/) ⭐ 12,210 | 🐛 765 | 🌐 C++ | 📅 2026-11-25 ![c++][cpp] (Highly customizable Wayland bar for Sway and Wlroots based compositors.)
 * [HyprPanel](https://github.com/Jas-SinghFSU/HyprPanel) ⚠️ Archived ![typescript][ts] (A Bar/Panel for Hyprland with extensive customizability and context menus.)
-* [ironbar](https://github.com/JakeStanger/ironbar) ⭐ 1,529 | 🐛 108 | 🌐 Rust | 📅 2026-11-28 ![rust][rs] (Very customizable bar with gui components)
+* [ironbar](https://github.com/JakeStanger/ironbar) ⭐ 1,531 | 🐛 109 | 🌐 Rust | 📅 2026-11-29 ![rust][rs] (Very customizable bar with gui components)
 * [fabric](https://github.com/Fabric-Development/fabric) ⭐ 1,405 | 🐛 4 | 🌐 Python | 📅 2026-11-01 ![python][py] (Fabric is a python widgets framework for wayland and X11 using gtk)
-* [ashell](https://github.com/MalpenZibo/ashell) ⭐ 1,176 | 🐛 56 | 🌐 Rust | 📅 2026-11-28 ![rust][rs] (A ready to go Wayland status bar for Hyprland)
+* [ashell](https://github.com/MalpenZibo/ashell) ⭐ 1,177 | 🐛 56 | 🌐 Rust | 📅 2026-11-29 ![rust][rs] (A ready to go Wayland status bar for Hyprland)
 * [wayle](https://github.com/wayle-rs/wayle) ⭐ 1,026 | 🐛 187 | 🌐 Rust | 📅 2026-11-02 ![rust][rs] (A Wayland desktop shell with the bar, notifications, OSD, wallpaper, and device controls built in.)
-* [Tide-island](https://github.com/enhaoswen/Tide-island) ⭐ 797 | 🐛 4 | 🌐 QML | 📅 2026-11-28 ![c++][cpp] (Lightweight, flexible interactive island for Hyprland)
-* [nwg-panel](https://github.com/nwg-piotr/nwg-panel) ⭐ 783 | 🐛 20 | 🌐 Python | 📅 2026-11-05 ![python][py] (GTK3-based panel with good support for Hyprland)
+* [Tide-island](https://github.com/enhaoswen/Tide-island) ⭐ 798 | 🐛 4 | 🌐 QML | 📅 2026-11-28 ![c++][cpp] (Lightweight, flexible interactive island for Hyprland)
+* [nwg-panel](https://github.com/nwg-piotr/nwg-panel) ⭐ 783 | 🐛 21 | 🌐 Python | 📅 2026-11-05 ![python][py] (GTK3-based panel with good support for Hyprland)
 * [ignis](https://github.com/linkfrg/ignis) ⭐ 695 | 🐛 69 | 🌐 Python | 📅 2026-11-19 ![python][py] (GTK4-based widget framework for bars and other widgets)
 * [gBar](https://github.com/scorpion-26/gBar) ⭐ 542 | 🐛 38 | 🌐 C++ | 📅 2024-12-17 ![c++][cpp] (GTK3 based blazingly fast and efficient status bar)
 * [nwg-dock-hyprland](https://github.com/nwg-piotr/nwg-dock-hyprland) ⭐ 458 | 🐛 32 | 🌐 Go | 📅 2026-08-19 ![go][go] (GTK3-based dock for Hyprland)
@@ -127,7 +127,7 @@ These technically aren't hyprland plugins, but extend hyprland functionality usi
 
 * [mako](https://github.com/emersion/mako) ⭐ 3,322 | 🐛 142 | 🌐 C | 📅 2026-10-29 ![c][c] (Very simple and configurable notification daemon)
 * [SwayNotificationCenter](https://github.com/ErikReider/SwayNotificationCenter) ⭐ 2,659 | 🐛 128 | 🌐 Vala | 📅 2026-06-25 ![vala][va] (GNOME like notification daemon, with GUI and all)
-* [Hokum](https://github.com/anomalyco/hokum) ⭐ 260 | 🐛 13 | 🌐 Rust | 📅 2026-11-14 ![rust][rs] (GPU-rendered notification daemon with themes, per-app rules and Do not disturb)
+* [Hokum](https://github.com/anomalyco/hokum) ⭐ 261 | 🐛 13 | 🌐 Rust | 📅 2026-11-14 ![rust][rs] (GPU-rendered notification daemon with themes, per-app rules and Do not disturb)
 * [hyprnotify](https://github.com/codelif/hyprnotify) ⭐ 124 | 🐛 8 | 🌐 Go | 📅 2026-07-11 ![go][go] (Notification daemon with 'hyprctl notify' as backend)
 * [dunst](https://dunst-project.org/) ![c][c] (Very customizable notification daemon)
 * [fnott](https://codeberg.org/dnkl/fnott) ![c][c] (Featureful and configurable notification daemon)
@@ -142,7 +142,7 @@ These technically aren't hyprland plugins, but extend hyprland functionality usi
 
 #### Misc
 
-* [easyeffects](https://github.com/wwmm/easyeffects) ⭐ 10,558 | 🐛 291 | 🌐 HTML | 📅 2026-11-28 ![c++][cpp] (Limiter, compressor, convolver, equalizer and auto volume and many other plugins for PipeWire applications)
+* [easyeffects](https://github.com/wwmm/easyeffects) ⭐ 10,564 | 🐛 292 | 🌐 HTML | 📅 2026-11-29 ![c++][cpp] (Limiter, compressor, convolver, equalizer and auto volume and many other plugins for PipeWire applications)
 * [Ianny](https://github.com/zefr0x/ianny) ⭐ 222 | 🐛 7 | 🌐 Rust | 📅 2026-01-07 ![rust][rs] (Periodically informs user to take breaks by keeping track of usage patterns)
 * [syspower](https://github.com/System64fumo/syspower) ⭐ 66 | 🐛 1 | 🌐 C++ | 📅 2026-01-01 ![c++][cpp] (Simple power menu/shutdown screen)
 * [sysauth](https://github.com/System64fumo/sysauth) ⭐ 29 | 🐛 0 | 🌐 C++ | 📅 2026-04-24 ![c++][cpp] (Simple authentication popup)
@@ -150,10 +150,10 @@ These technically aren't hyprland plugins, but extend hyprland functionality usi
 
 ### Runners, Menus, and Application Launchers
 
-* [rofi](https://github.com/davatorium/rofi) ⭐ 16,568 | 🐛 120 | 🌐 C | 📅 2026-11-23 ![c][c] (A window switcher, application launcher and dmenu replacement)
-* [vicinae](https://github.com/vicinaehq/vicinae) ⭐ 10,745 | 🐛 288 | 🌐 C++ | 📅 2026-11-27 ![c++][cpp] (Vicinae is a high-performance, native launcher for your desktop inspired by Raycast)
-* [walker](https://github.com/abenz1267/walker) ⭐ 3,109 | 🐛 30 | 🌐 Rust | 📅 2026-11-24 ![rust][rs] (A wayland native, highly customizable and extensible runner)
-* [bemenu](https://github.com/Cloudef/bemenu) ⭐ 1,506 | 🐛 93 | 🌐 C | 📅 2025-08-29 ![c][c] (Looks like dmenu, but crossplatform)
+* [rofi](https://github.com/davatorium/rofi) ⭐ 16,573 | 🐛 120 | 🌐 C | 📅 2026-11-29 ![c][c] (A window switcher, application launcher and dmenu replacement)
+* [vicinae](https://github.com/vicinaehq/vicinae) ⭐ 10,759 | 🐛 292 | 🌐 C++ | 📅 2026-11-29 ![c++][cpp] (Vicinae is a high-performance, native launcher for your desktop inspired by Raycast)
+* [walker](https://github.com/abenz1267/walker) ⭐ 3,110 | 🐛 30 | 🌐 Rust | 📅 2026-11-24 ![rust][rs] (A wayland native, highly customizable and extensible runner)
+* [bemenu](https://github.com/Cloudef/bemenu) ⭐ 1,505 | 🐛 93 | 🌐 C | 📅 2025-08-29 ![c][c] (Looks like dmenu, but crossplatform)
 * [tofi](https://github.com/philj56/tofi) ⭐ 1,413 | 🐛 115 | 🌐 C | 📅 2024-12-30 ![c][c] (Very tiny rofi inspired menu)
 * [anyrun](https://github.com/Kirottu/anyrun) ⭐ 1,324 | 🐛 74 | 🌐 Rust | 📅 2026-11-11 ![rust][rs] (A wayland native, highly customizable runner, similar to krunner)
 * [onagre](https://github.com/onagre-launcher/onagre) ⭐ 677 | 🐛 12 | 🌐 Rust | 📅 2025-04-24 ![rust][rs] (A general purpose application launcher for X and wayland inspired by rofi/wofi and alfred)
@@ -167,8 +167,8 @@ These technically aren't hyprland plugins, but extend hyprland functionality usi
 ### Wallpaper
 
 * [swww](https://github.com/Horus645/swww) ⚠️ Archived ![rust][rs] (Wallpaper daemon with live switching, awesome animations, and GIF support)
-* [mpvpaper](https://github.com/GhostNaN/mpvpaper) ⭐ 1,669 | 🐛 17 | 🌐 C | 📅 2026-08-29 ![c][c] (Wallpaper daemon that wraps MPV, useful for videos, and more advanced usage)
-* [Hyprpaper](https://github.com/hyprwm/hyprpaper) ⭐ 1,365 | 🐛 55 | 🌐 C++ | 📅 2026-11-24 ![c++][cpp] (Blazing fast wayland wallpaper utility with IPC controls)
+* [mpvpaper](https://github.com/GhostNaN/mpvpaper) ⭐ 1,670 | 🐛 17 | 🌐 C | 📅 2026-08-29 ![c][c] (Wallpaper daemon that wraps MPV, useful for videos, and more advanced usage)
+* [Hyprpaper](https://github.com/hyprwm/hyprpaper) ⭐ 1,365 | 🐛 52 | 🌐 C++ | 📅 2026-11-29 ![c++][cpp] (Blazing fast wayland wallpaper utility with IPC controls)
 * [waypaper](https://github.com/anufrievroman/waypaper) ⭐ 1,086 | 🐛 17 | 🌐 Python | 📅 2026-10-28 ![python][py] (GUI wallpaper setter)
 * [swaybg](https://github.com/swaywm/swaybg) ⭐ 830 | 🐛 14 | 🌐 C | 📅 2026-09-10 ![c][c] (Very simple wallpaper daemon used by default on sway)
 * [wpaperd](https://github.com/danyspin97/wpaperd) ⭐ 630 | 🐛 38 | 🌐 Rust | 📅 2026-08-10 ![rust][rs] (Minimal wallpaper daemon for Wayland)
@@ -180,11 +180,11 @@ These technically aren't hyprland plugins, but extend hyprland functionality usi
 ### Display
 
 * [wluma](https://github.com/maximbaz/wluma) ⭐ 965 | 🐛 3 | 🌐 Rust | 📅 2026-11-07 ![rust][rs] (Automatically adjust screen brightness based on the screen contents and amount of ambient light)
-* [hyprshade](https://github.com/loqusion/hyprshade) ⭐ 576 | 🐛 9 | 🌐 Python | 📅 2026-06-07 ![python][py] (Frontend to Hyprland's screen shader feature)
+* [hyprshade](https://github.com/loqusion/hyprshade) ⭐ 577 | 🐛 9 | 🌐 Python | 📅 2026-06-07 ![python][py] (Frontend to Hyprland's screen shader feature)
 * [wl-mirror](https://github.com/Ferdi265/wl-mirror) ⭐ 550 | 🐛 21 | 🌐 C | 📅 2026-10-26 ![c][c] (A simple Wayland output mirror client)
 * [HyprDynamicMonitors](https://github.com/fiffeek/hyprdynamicmonitors) ⭐ 369 | 🐛 23 | 🌐 Go | 📅 2026-02-02 ![go][go] (Power-state-aware dynamic display configuration tool with a TUI)
 * [iio-hyprland](https://github.com/JeanSchoeller/iio-hyprland) ⭐ 111 | 🐛 1 | 🌐 C | 📅 2026-11-24 ![c][c] (Listen iio-sensor-proxy and auto change Hyprland output orientation)
-* [hyproled](https://github.com/mklan/hyproled) ⭐ 77 | 🐛 0 | 🌐 Shell | 📅 2026-10-26 ![shell][sh] (A shader utility to prevent OLED burn in)
+* [hyproled](https://github.com/mklan/hyproled) ⭐ 78 | 🐛 0 | 🌐 Shell | 📅 2026-10-26 ![shell][sh] (A shader utility to prevent OLED burn in)
 * [monitor-attached](https://github.com/coffebar/hyprland-monitor-attached) ⭐ 50 | 🐛 1 | 🌐 Rust | 📅 2026-05-04 ![rust][rs] (Run the user's script when you connect or disconnect monitors)
 * [Hyprlux](https://github.com/amadejkastelic/Hyprlux) ⭐ 37 | 🐛 0 | 🌐 Rust | 📅 2025-11-09 ![rust][rs] (Automatically adjust gamma based on time of day and toggle vibrance when certain windows are in focus)
 * [wlr-rander](https://sr.ht/~emersion/wlr-randr/) ![c][c] (An xrandr clone for wlroots compositors)
@@ -215,18 +215,18 @@ These technically aren't hyprland plugins, but extend hyprland functionality usi
 
 #### All in one Tools
 
-* [Flameshot](https://github.com/flameshot-org/flameshot) ⭐ 31,755 | 🐛 760 | 🌐 C++ | 📅 2026-11-23 ![c++][cpp] (All in one screenshotting tool with gui, annotation, + more) **(To use make sure you have grim flag enabled)**
-* [satty](https://github.com/gabm/satty) ⭐ 2,523 | 🐛 71 | 🌐 Rust | 📅 2026-11-25 ![rust][rs] (A screenshot annotation tool inspired by Swappy and Flameshot)
+* [Flameshot](https://github.com/flameshot-org/flameshot) ⭐ 31,761 | 🐛 761 | 🌐 C++ | 📅 2026-11-23 ![c++][cpp] (All in one screenshotting tool with gui, annotation, + more) **(To use make sure you have grim flag enabled)**
+* [satty](https://github.com/gabm/satty) ⭐ 2,527 | 🐛 70 | 🌐 Rust | 📅 2026-11-25 ![rust][rs] (A screenshot annotation tool inspired by Swappy and Flameshot)
 * [swappy](https://github.com/jtheoof/swappy) ⭐ 1,524 | 🐛 32 | 🌐 C | 📅 2026-11-08 ![c][c] (A Wayland native snapshot editing tool, inspired by Snappy on macOS)
-* [Hyprshot](https://github.com/Gustash/Hyprshot) ⭐ 891 | 🐛 81 | 🌐 Shell | 📅 2024-07-29 ![shell][sh] (Another grimshot-like tool to make things easier)
+* [Hyprshot](https://github.com/Gustash/Hyprshot) ⭐ 892 | 🐛 81 | 🌐 Shell | 📅 2024-07-29 ![shell][sh] (Another grimshot-like tool to make things easier)
 * [Grimblast](https://github.com/hyprwm/contrib/tree/main/grimblast) ⭐ 402 | 🐛 16 | 🌐 Shell | 📅 2026-11-25 ![shell][sh] (Port of grimshot, which is an abstraction over grim and slurp)
 * [Watershot](https://github.com/Kirottu/watershot) ⭐ 212 | 🐛 23 | 🌐 Rust | 📅 2024-06-28 ![rust][rs] (A simple wayland native screenshot tool)
-* [Wayshot](https://github.com/waycrate/wayshot) ⭐ 196 | 🐛 10 | 🌐 Rust | 📅 2026-11-28 ![rust][rs] (Basic screenshot tool made for speed and in rust)
+* [Wayshot](https://github.com/waycrate/wayshot) ⭐ 197 | 🐛 10 | 🌐 Rust | 📅 2026-11-28 ![rust][rs] (Basic screenshot tool made for speed and in rust)
 
 #### Raw Tools
 
 * [slurp](https://github.com/emersion/slurp) ⭐ 1,312 | 🐛 56 | 🌐 C | 📅 2026-05-10 ![c][c] (Basic area selection tool)
-* [Hyprpicker](https://github.com/hyprwm/hyprpicker) ⭐ 1,153 | 🐛 25 | 🌐 C++ | 📅 2026-11-16  ![c++][cpp] (wlroots-compatible Wayland color picker that does not suck)
+* [Hyprpicker](https://github.com/hyprwm/hyprpicker) ⭐ 1,154 | 🐛 25 | 🌐 C++ | 📅 2026-11-16  ![c++][cpp] (wlroots-compatible Wayland color picker that does not suck)
 * [Wayfreeze](https://github.com/Jappie3/wayfreeze) ⭐ 123 | 🐛 3 | 🌐 Rust | 📅 2026-08-23 ![rust][rs] (Tool to freeze the screen of a Wayland compositor)
 * [grim-hyprland](https://github.com/eriedaberrie/grim-hyprland) ⭐ 41 | 🐛 1 | 🌐 C | 📅 2026-02-25 ![c][c] (Drop-in replacement Grim fork with support for Hyprland's window capture protocol)
 * [waysip](https://github.com/waycrate/waysip) ⭐ 30 | 🐛 3 | 🌐 Rust | 📅 2026-11-17 ![rust][rs] (Wayland native area selector)
@@ -241,16 +241,16 @@ These technically aren't hyprland plugins, but extend hyprland functionality usi
 #### Annotation
 
 * [swappy](https://github.com/jtheoof/swappy) ⭐ 1,524 | 🐛 32 | 🌐 C | 📅 2026-11-08 ![c][c] (Annotation gui made in gtk)
-* [hyprmarker](https://github.com/devmobasa/hyprmarker) ⭐ 803 | 🐛 0 | 🌐 Rust | 📅 2026-11-22 ![rust][rs] (ZoomIt-inspired annotation and screenshot tool with drawing, shapes, text, and whiteboard modes)
+* [hyprmarker](https://github.com/devmobasa/hyprmarker) ⭐ 804 | 🐛 0 | 🌐 Rust | 📅 2026-11-22 ![rust][rs] (ZoomIt-inspired annotation and screenshot tool with drawing, shapes, text, and whiteboard modes)
 
 #### Zooming utilities
 
-* [woomer](https://github.com/coffeeispower/woomer) ⭐ 281 | 🐛 17 | 🌐 Rust | 📅 2026-11-14 ![rust][rs] (Zooming utility for Wayland inspired by tsoding's boomer)
+* [woomer](https://github.com/coffeeispower/woomer) ⭐ 282 | 🐛 17 | 🌐 Rust | 📅 2026-11-14 ![rust][rs] (Zooming utility for Wayland inspired by tsoding's boomer)
 
 ### Input
 
 * [Keymapper](https://github.com/houmain/keymapper) ⭐ 1,190 | 🐛 13 | 🌐 C++ | 📅 2026-11-22 ![c++][cpp] (A cross-platform context-aware key remapper)
-* [hyprland-per-window-layout](https://github.com/coffebar/hyprland-per-window-layout) ⭐ 167 | 🐛 1 | 🌐 Rust | 📅 2026-01-11 ![rust][rs] (Per window keyboard layout, zero-configuration, just works out of the box)
+* [hyprland-per-window-layout](https://github.com/coffebar/hyprland-per-window-layout) ⭐ 168 | 🐛 1 | 🌐 Rust | 📅 2026-01-11 ![rust][rs] (Per window keyboard layout, zero-configuration, just works out of the box)
 * [Hyprkeys](https://github.com/hyprland-community/Hyprkeys) ⚠️ Archived ![go][go] (Utility for dealing with keybinds in Hyprland)
 * [hyprland-per-window-layout](https://github.com/MahouShoujoMivutilde/hyprland-per-window-layout) ⭐ 14 | 🐛 1 | 🌐 Shell | 📅 2024-10-04 ![shell][sh] (Script to maintain per window keyboard layout) (language)
 
@@ -271,13 +271,13 @@ These technically aren't hyprland plugins, but extend hyprland functionality usi
 
 #### Idle Daemons
 
-* [swayidle](https://github.com/swaywm/swayidle) ⭐ 771 | 🐛 40 | 🌐 C | 📅 2026-10-25 ![c][c] (Idle daemon used by default in sway, also only one I could find for wlroots)
+* [swayidle](https://github.com/swaywm/swayidle) ⭐ 772 | 🐛 40 | 🌐 C | 📅 2026-10-25 ![c][c] (Idle daemon used by default in sway, also only one I could find for wlroots)
 * [hypridle](https://github.com/hyprwm/hypridle) ⭐ 713 | 🐛 41 | 🌐 C++ | 📅 2026-11-28 ![c++][cpp] (Hyprland's idle daemon)
 * [aedle](https://git.sr.ht/~aeldit/aedle) ![rust][rs] (An idle management daemon for wayland)
 
 #### Lockers
 
-* [hyprlock](https://github.com/hyprwm/hyprlock) ⭐ 1,700 | 🐛 212 | 🌐 C++ | 📅 2026-11-24 ![c++][cpp] (Hyprland's GPU-accelerated screen locking utility)
+* [hyprlock](https://github.com/hyprwm/hyprlock) ⭐ 1,700 | 🐛 210 | 🌐 C++ | 📅 2026-11-29 ![c++][cpp] (Hyprland's GPU-accelerated screen locking utility)
 * [swaylock](https://github.com/swaywm/swaylock) ⭐ 1,242 | 🐛 106 | 🌐 C | 📅 2026-10-29 ![c][c] (Sway's default locker, very configurable, and popular)
 * [swaylock-effects](https://github.com/mortie/swaylock-effects) ⭐ 869 | 🐛 61 | 🌐 C | 📅 2023-11-28 ![c][c] (Fork of swaylock, but with effects ^)
 * [syslock](https://github.com/System64fumo/syslock) ⭐ 19 | 🐛 0 | 🌐 C++ | 📅 2026-09-26 ![c++][cpp] (Simple screen locker for wayland)
@@ -286,7 +286,7 @@ These technically aren't hyprland plugins, but extend hyprland functionality usi
 #### Clipboard Managers
 
 * [cliphist](https://github.com/sentriz/cliphist) ⭐ 1,584 | 🐛 9 | 🌐 Go | 📅 2026-11-25 ![go][go] (Wayland clipboard manager)
-* [clipvault](https://github.com/Rolv-Apneseth/clipvault) ⭐ 120 | 🐛 3 | 🌐 Rust | 📅 2026-11-21 ![rust][rs] (Clipboard manager for Wayland)
+* [clipvault](https://github.com/Rolv-Apneseth/clipvault) ⭐ 120 | 🐛 3 | 🌐 Rust | 📅 2026-11-29 ![rust][rs] (Clipboard manager for Wayland)
 * [clipman](https://github.com/chmouel/clipman) ⭐ 91 | 🐛 5 | 🌐 Go | 📅 2026-11-03 ![go][go] (A simple clipboard manager for Wayland)
 
 #### Time Tracker
@@ -295,12 +295,12 @@ These technically aren't hyprland plugins, but extend hyprland functionality usi
 
 ##### Display Managers
 
-* [SDDM](https://github.com/sddm/sddm) ⭐ 2,396 | 🐛 763 | 🌐 C++ | 📅 2026-11-18 ![c++][cpp]
+* [SDDM](https://github.com/sddm/sddm) ⭐ 2,397 | 🐛 763 | 🌐 C++ | 📅 2026-11-18 ![c++][cpp]
 * [lightdm](https://github.com/canonical/lightdm) ⭐ 1,025 | 🐛 246 | 🌐 C | 📅 2026-11-23 ![c][c] (Display manager with a bunch of greeters, more info on gh repo)
 * [GDM](https://wiki.gnome.org/Projects/GDM) ![c][c]
 * [ly](https://codeberg.org/fairyglade/ly) ![zig][z] (A lightweight TUI *ncurses-like* display manager for Linux and BSD)
 * [Greetd](https://sr.ht/~kennylevinsen/greetd/) ![rust][rs] (Login daemon with a couple greeters, bellow are some good ones)
-  * [tuigreet](https://github.com/apognu/tuigreet) ⭐ 1,884 | 🐛 38 | 🌐 Rust | 📅 2026-11-25 ![rust][rs] (Graphical console greeter for greetd)
+  * [tuigreet](https://github.com/apognu/tuigreet) ⭐ 1,886 | 🐛 37 | 🌐 Rust | 📅 2026-11-25 ![rust][rs] (Graphical console greeter for greetd)
   * [gtkgreet](https://git.sr.ht/~kennylevinsen/gtkgreet) ![c][c] (Very simple gtk greeter)
   * [qtgreet](https://gitlab.com/marcusbritanicus/QtGreet) ![c++][cpp] (Configurable and overall more complicated greeter in QT)
   * [wlgreet](https://git.sr.ht/~kennylevinsen/wlgreet) ![rust][rs] (Very basic greeter in raw wayland and SCTK)
@@ -367,4 +367,4 @@ These technically aren't hyprland plugins, but extend hyprland functionality usi
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
