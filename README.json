@@ -599,8 +599,8 @@
             "id": 818303428,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-10-05T21:25:16Z",
-            "open_issues": 24,
+            "last_commit": "2026-11-30T11:44:12Z",
+            "open_issues": 21,
             "owner": "VirtCode",
             "repo": "hypr-dynamic-cursors",
             "stars": 770,
@@ -671,10 +671,10 @@
             "language": "C++",
             "license": "BSD-3-Clause",
             "last_commit": "2026-11-10T00:54:39Z",
-            "open_issues": 38,
+            "open_issues": 39,
             "owner": "raybbian",
             "repo": "hyprtasking",
-            "stars": 399,
+            "stars": 398,
             "topics": []
           },
           "first_seen": "2026-08-29T01:46:00.592Z"
@@ -975,7 +975,7 @@
                 "open_issues": 164,
                 "owner": "hyprwm",
                 "repo": "hyprland-plugins",
-                "stars": 1484,
+                "stars": 1486,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:46:00.592Z"
@@ -996,7 +996,7 @@
                 "open_issues": 164,
                 "owner": "hyprwm",
                 "repo": "hyprland-plugins",
-                "stars": 1484,
+                "stars": 1486,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:46:00.592Z"
@@ -1017,7 +1017,7 @@
                 "open_issues": 164,
                 "owner": "hyprwm",
                 "repo": "hyprland-plugins",
-                "stars": 1484,
+                "stars": 1486,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:46:00.592Z"
@@ -1038,7 +1038,7 @@
                 "open_issues": 164,
                 "owner": "hyprwm",
                 "repo": "hyprland-plugins",
-                "stars": 1484,
+                "stars": 1486,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:46:00.592Z"
@@ -1057,7 +1057,7 @@
             "open_issues": 164,
             "owner": "hyprwm",
             "repo": "hyprland-plugins",
-            "stars": 1484,
+            "stars": 1486,
             "topics": []
           },
           "title": "Official plugins",
@@ -1181,7 +1181,7 @@
                 "open_issues": 210,
                 "owner": "hyprwm",
                 "repo": "hyprlock",
-                "stars": 1700,
+                "stars": 1701,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:46:00.592Z"
@@ -1202,7 +1202,7 @@
                 "open_issues": 52,
                 "owner": "hyprwm",
                 "repo": "hyprpaper",
-                "stars": 1365,
+                "stars": 1366,
                 "topics": [
                   "cpp20",
                   "wallpaper",
@@ -1272,7 +1272,7 @@
                 "language": "C++",
                 "license": "BSD-3-Clause",
                 "last_commit": "2026-11-16T13:06:26Z",
-                "open_issues": 10,
+                "open_issues": 11,
                 "owner": "hyprwm",
                 "repo": "hyprcursor",
                 "stars": 583,
@@ -1324,7 +1324,7 @@
                 "open_issues": 387,
                 "owner": "elkowar",
                 "repo": "eww",
-                "stars": 12785,
+                "stars": 12787,
                 "topics": [
                   "desktop",
                   "eww",
@@ -1353,8 +1353,8 @@
                 "id": 144071425,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-25T10:26:29Z",
-                "open_issues": 765,
+                "last_commit": "2026-12-01T00:25:54Z",
+                "open_issues": 768,
                 "owner": "Alexays",
                 "repo": "Waybar",
                 "stars": 12210,
@@ -1386,7 +1386,7 @@
                 "open_issues": 226,
                 "owner": "Jas-SinghFSU",
                 "repo": "HyprPanel",
-                "stars": 2176,
+                "stars": 2175,
                 "topics": [
                   "ags",
                   "astal",
@@ -1422,11 +1422,11 @@
                 "id": 524500186,
                 "language": "Rust",
                 "license": "MIT",
-                "last_commit": "2026-11-29T23:35:48Z",
-                "open_issues": 109,
+                "last_commit": "2026-11-30T15:14:40Z",
+                "open_issues": 111,
                 "owner": "JakeStanger",
                 "repo": "ironbar",
-                "stars": 1531,
+                "stars": 1532,
                 "topics": [
                   "bar",
                   "desktop",
@@ -1460,7 +1460,7 @@
                 "open_issues": 4,
                 "owner": "Fabric-Development",
                 "repo": "fabric",
-                "stars": 1405,
+                "stars": 1406,
                 "topics": [
                   "desktop-widgets",
                   "gtk",
@@ -1487,10 +1487,10 @@
                 "language": "Rust",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-29T11:56:18Z",
-                "open_issues": 56,
+                "open_issues": 58,
                 "owner": "MalpenZibo",
                 "repo": "ashell",
-                "stars": 1177,
+                "stars": 1179,
                 "topics": [
                   "bar",
                   "hyprland",
@@ -1518,10 +1518,10 @@
                 "language": "Rust",
                 "license": "MIT",
                 "last_commit": "2026-11-02T09:04:54Z",
-                "open_issues": 187,
+                "open_issues": 189,
                 "owner": "wayle-rs",
                 "repo": "wayle",
-                "stars": 1026,
+                "stars": 1028,
                 "topics": [
                   "bar",
                   "catppuccin",
@@ -1559,7 +1559,7 @@
                 "open_issues": 4,
                 "owner": "enhaoswen",
                 "repo": "Tide-island",
-                "stars": 798,
+                "stars": 801,
                 "topics": [
                   "archlinux",
                   "bar",
@@ -1669,7 +1669,7 @@
                 "open_issues": 32,
                 "owner": "nwg-piotr",
                 "repo": "nwg-dock-hyprland",
-                "stars": 458,
+                "stars": 459,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:46:00.592Z"
@@ -1884,7 +1884,7 @@
                     "open_issues": 142,
                     "owner": "emersion",
                     "repo": "mako",
-                    "stars": 3322,
+                    "stars": 3324,
                     "topics": [
                       "cli",
                       "notifications",
@@ -1906,11 +1906,11 @@
                     "id": 390109160,
                     "language": "Vala",
                     "license": "GPL-3.0",
-                    "last_commit": "2026-06-25T15:18:34Z",
-                    "open_issues": 128,
+                    "last_commit": "2026-11-30T12:44:07Z",
+                    "open_issues": 127,
                     "owner": "ErikReider",
                     "repo": "SwayNotificationCenter",
-                    "stars": 2659,
+                    "stars": 2661,
                     "topics": [
                       "adwaita",
                       "gtk",
@@ -1943,10 +1943,10 @@
                     "language": "Rust",
                     "license": "MIT",
                     "last_commit": "2026-11-14T03:46:35Z",
-                    "open_issues": 13,
+                    "open_issues": 14,
                     "owner": "anomalyco",
                     "repo": "hokum",
-                    "stars": 261,
+                    "stars": 262,
                     "topics": []
                   },
                   "first_seen": "2026-10-30T22:23:54.041Z"
@@ -2004,7 +2004,7 @@
                     "open_issues": 40,
                     "owner": "ErikReider",
                     "repo": "SwayOSD",
-                    "stars": 1333,
+                    "stars": 1334,
                     "topics": [
                       "on-screen-display",
                       "sway",
@@ -2138,11 +2138,11 @@
                     "id": 85591067,
                     "language": "HTML",
                     "license": "GPL-3.0",
-                    "last_commit": "2026-11-29T15:31:30Z",
-                    "open_issues": 292,
+                    "last_commit": "2026-11-30T14:55:13Z",
+                    "open_issues": 293,
                     "owner": "wwmm",
                     "repo": "easyeffects",
-                    "stars": 10564,
+                    "stars": 10567,
                     "topics": [
                       "auto-volume",
                       "compressor",
@@ -2266,7 +2266,7 @@
                 "open_issues": 120,
                 "owner": "davatorium",
                 "repo": "rofi",
-                "stars": 16573,
+                "stars": 16576,
                 "topics": [
                   "application-launcher",
                   "c",
@@ -2293,11 +2293,11 @@
                 "id": 1027461827,
                 "language": "C++",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-29T15:23:08Z",
-                "open_issues": 292,
+                "last_commit": "2026-11-30T12:40:20Z",
+                "open_issues": 297,
                 "owner": "vicinaehq",
                 "repo": "vicinae",
-                "stars": 10759,
+                "stars": 10783,
                 "topics": [
                   "app-launcher",
                   "cpp23",
@@ -2326,11 +2326,11 @@
                 "id": 768413390,
                 "language": "Rust",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-24T16:26:18Z",
+                "last_commit": "2026-11-30T12:31:14Z",
                 "open_issues": 30,
                 "owner": "abenz1267",
                 "repo": "walker",
-                "stars": 3110,
+                "stars": 3111,
                 "topics": [
                   "runner",
                   "rust",
@@ -2404,7 +2404,7 @@
                 "language": "Rust",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-11T14:27:18Z",
-                "open_issues": 74,
+                "open_issues": 73,
                 "owner": "anyrun-org",
                 "repo": "anyrun",
                 "stars": 1324,
@@ -2617,7 +2617,7 @@
                 "open_issues": 52,
                 "owner": "hyprwm",
                 "repo": "hyprpaper",
-                "stars": 1365,
+                "stars": 1366,
                 "topics": [
                   "cpp20",
                   "wallpaper",
@@ -2765,7 +2765,7 @@
                 "open_issues": 3,
                 "owner": "max-baz",
                 "repo": "wluma",
-                "stars": 965,
+                "stars": 964,
                 "topics": [
                   "adaptive",
                   "adaptive-brightness",
@@ -2836,7 +2836,7 @@
                 "open_issues": 21,
                 "owner": "Ferdi265",
                 "repo": "wl-mirror",
-                "stars": 550,
+                "stars": 551,
                 "topics": [
                   "c",
                   "cmake",
@@ -3094,7 +3094,7 @@
                 "open_issues": 24,
                 "owner": "H3rmt",
                 "repo": "hyprshell",
-                "stars": 601,
+                "stars": 600,
                 "topics": [
                   "hyprland",
                   "wayland"
@@ -3273,11 +3273,11 @@
                     "id": 90902132,
                     "language": "C++",
                     "license": "GPL-3.0",
-                    "last_commit": "2026-11-23T12:11:03Z",
-                    "open_issues": 761,
+                    "last_commit": "2026-11-30T22:26:36Z",
+                    "open_issues": 759,
                     "owner": "flameshot-org",
                     "repo": "flameshot",
-                    "stars": 31761,
+                    "stars": 31777,
                     "topics": [
                       "capture",
                       "cross-platform",
@@ -3304,11 +3304,11 @@
                     "id": 694624830,
                     "language": "Rust",
                     "license": "MPL-2.0",
-                    "last_commit": "2026-11-25T07:13:41Z",
-                    "open_issues": 70,
+                    "last_commit": "2026-12-01T06:32:52Z",
+                    "open_issues": 71,
                     "owner": "Satty-org",
                     "repo": "Satty",
-                    "stars": 2527,
+                    "stars": 2528,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T01:46:00.592Z"
@@ -3416,8 +3416,8 @@
                     "id": 458755202,
                     "language": "Rust",
                     "license": "BSD-2-Clause",
-                    "last_commit": "2026-11-28T16:13:17Z",
-                    "open_issues": 10,
+                    "last_commit": "2026-11-30T13:15:07Z",
+                    "open_issues": 11,
                     "owner": "waycrate",
                     "repo": "wayshot",
                     "stars": 197,
@@ -3450,7 +3450,7 @@
                     "language": "C",
                     "license": "MIT",
                     "last_commit": "2026-05-10T11:04:31Z",
-                    "open_issues": 56,
+                    "open_issues": 57,
                     "owner": "emersion",
                     "repo": "slurp",
                     "stars": 1312,
@@ -3576,7 +3576,7 @@
                     "id": 1067606026,
                     "language": "C",
                     "license": "MIT",
-                    "last_commit": "2026-11-19T03:54:42Z",
+                    "last_commit": "2026-11-30T14:49:38Z",
                     "open_issues": 1,
                     "owner": "faergeek",
                     "repo": "still",
@@ -3611,7 +3611,7 @@
                     "language": "C++",
                     "license": "MIT",
                     "last_commit": "2026-04-12T06:03:50Z",
-                    "open_issues": 62,
+                    "open_issues": 65,
                     "owner": "ammen99",
                     "repo": "wf-recorder",
                     "stars": 1338,
@@ -3635,7 +3635,7 @@
                     "open_issues": 30,
                     "owner": "rosalyntg",
                     "repo": "wl-screenrec",
-                    "stars": 661,
+                    "stars": 662,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T01:46:00.592Z"
@@ -3691,7 +3691,7 @@
                     "open_issues": 0,
                     "owner": "devmobasa",
                     "repo": "wayscriber",
-                    "stars": 804,
+                    "stars": 805,
                     "topics": [
                       "annotations",
                       "arch-linux",
@@ -3886,7 +3886,7 @@
                     "open_issues": 30,
                     "owner": "jjsullivan5196",
                     "repo": "wvkbd",
-                    "stars": 493,
+                    "stars": 494,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T01:46:00.592Z"
@@ -3968,7 +3968,7 @@
                     "open_issues": 9,
                     "owner": "AMNatty",
                     "repo": "wleave",
-                    "stars": 347,
+                    "stars": 348,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T01:46:00.592Z"
@@ -4100,7 +4100,7 @@
                     "open_issues": 210,
                     "owner": "hyprwm",
                     "repo": "hyprlock",
-                    "stars": 1700,
+                    "stars": 1701,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T01:46:00.592Z"
@@ -4121,7 +4121,7 @@
                     "open_issues": 106,
                     "owner": "swaywm",
                     "repo": "swaylock",
-                    "stars": 1242,
+                    "stars": 1243,
                     "topics": [
                       "sway",
                       "wayland",
@@ -4200,7 +4200,7 @@
                     "open_issues": 9,
                     "owner": "sentriz",
                     "repo": "cliphist",
-                    "stars": 1584,
+                    "stars": 1585,
                     "topics": [
                       "clipboard",
                       "clipboard-manager",
@@ -4255,8 +4255,8 @@
                     "id": 697629757,
                     "language": "Go",
                     "license": "GPL-3.0",
-                    "last_commit": "2026-11-03T06:57:36Z",
-                    "open_issues": 5,
+                    "last_commit": "2026-12-01T01:00:00Z",
+                    "open_issues": 3,
                     "owner": "chmouel",
                     "repo": "clipman",
                     "stars": 91,
@@ -4339,7 +4339,7 @@
                         "language": "C",
                         "license": "GPL-3.0",
                         "last_commit": "2026-11-23T16:15:46Z",
-                        "open_issues": 246,
+                        "open_issues": 248,
                         "owner": "ubuntu",
                         "repo": "lightdm",
                         "stars": 1025,
@@ -4368,7 +4368,7 @@
                             "open_issues": 37,
                             "owner": "tuigreet",
                             "repo": "tuigreet",
-                            "stars": 1886,
+                            "stars": 1887,
                             "topics": [
                               "greetd",
                               "linux",
@@ -4403,7 +4403,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T00:21:10.613Z",
+    "last_updated": "2026-12-01T08:33:49.236Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome list for Hyprland [maintainer=@yavko]",
@@ -4415,7 +4415,7 @@
       "open_issues": 90,
       "owner": "hyprland-community",
       "repo": "awesome-hyprland",
-      "stars": 5419,
+      "stars": 5417,
       "topics": [
         "awesome",
         "awesome-list",
